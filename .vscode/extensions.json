@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "bmewburn.vscode-intelephense-client",
+    "open-southeners.laravel-pint",
+    "esbenp.prettier-vscode",
+    "laravel.vscode-laravel",
+    "shufo.vscode-blade-formatter",
+    "editorconfig.editorconfig"
+  ]
+}

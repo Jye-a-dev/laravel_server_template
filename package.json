@@ -1,0 +1,32 @@
+{
+  "name": "laravel-api-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "composer install --no-dev --optimize-autoloader && php artisan optimize",
+    "start": "node scripts/serve.mjs",
+    "type-check": "php vendor/bin/phpstan analyse --memory-limit=512M",
+    "lint": "php vendor/bin/pint --test",
+    "format": "php vendor/bin/pint && npx prettier --write .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.php": [
+      "php vendor/bin/pint --test",
+      "php vendor/bin/phpstan analyse --memory-limit=512M --no-progress"
+    ],
+    "*.{js,mjs,cjs,json,md,yml,yaml,blade.php}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@shufo/prettier-plugin-blade": "^1.16.3",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1"
+  }
+}

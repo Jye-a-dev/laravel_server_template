@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Laravel generated / runtime files
+/bootstrap/cache/*.php
+/storage/logs/*.log
+/storage/app/examples.json
+/public/hot
+/public/storage
+
+# Caches & tooling
+.phpunit.result.cache
+.phpstan.cache/
+.DS_Store
+Thumbs.db
